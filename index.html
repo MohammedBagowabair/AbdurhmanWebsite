@@ -1,0 +1,531 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdulrahman Aldwani - .NET Developer Portfolio</title>
+    <meta name="description" content="Professional portfolio of Abdulrahman Aldwani, a .NET software engineer specializing in C#, ASP.NET Core, Azure, and enterprise application development.">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css"
+          rel="stylesheet" />
+
+    <!-- Alpine.js -->
+    <script defer
+            src="https://unpkg.com/alpinejs@3.x.x/dist/cdn.min.js"></script>
+
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="main.css" />
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" data-testid="nav-main">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo" data-testid="link-logo">MR Aldwani</a>
+                <div class="nav-links" id="navLinks">
+                    <a href="#about" data-testid="link-about">About</a>
+                    <a href="#projects" data-testid="link-projects">Projects</a>
+                    <a href="#skills" data-testid="link-skills">Skills</a>
+                    <a href="#experience" data-testid="link-experience">Experience</a>
+                    <a href="#contact" data-testid="link-contact">Contact</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="theme-toggle" id="themeToggle" data-testid="button-theme-toggle" aria-label="Toggle theme">
+                        <i class="fas fa-moon"></i>
+                    </button>
+                    <button class="mobile-menu-toggle" id="mobileMenuToggle" data-testid="button-mobile-menu" aria-label="Toggle menu">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title" data-testid="text-hero-title">
+                        Hi, I'm <span class="gradient-text">Abdulrahman Aldwani</span>
+                    </h1>
+                    <p class="hero-subtitle" data-testid="text-hero-subtitle">.NET Software Engineer & Team Leader</p>
+                    <p class="hero-description" data-testid="text-hero-description">
+                        Building scalable enterprise applications with C#, ASP.NET Core, and Azure.
+                        Passionate about clean architecture, performance optimization, and delivering high-quality solutions.
+                    </p>
+                    <div class="tech-stack">
+                        <span class="tech-badge" data-testid="badge-tech-csharp"><i class="fab fa-microsoft"></i> C#</span>
+                        <span class="tech-badge" data-testid="badge-tech-dotnet"><i class="fas fa-code"></i> .NET Core</span>
+                        <span class="tech-badge" data-testid="badge-tech-azure"><i class="fab fa-microsoft"></i> Azure</span>
+                        <span class="tech-badge" data-testid="badge-tech-sql"><i class="fas fa-database"></i> SQL Server</span>
+                    </div>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary" data-testid="button-view-projects">
+                            <i class="fas fa-folder"></i> View Projects
+                        </a>
+                        <a href="#contact" class="btn btn-outline" data-testid="button-contact">
+                            <i class="fas fa-envelope"></i> Get In Touch
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="images/personal.png"
+                         alt="MR BAGOWABAIR - Software Engineer"
+                         class="profile-image" />
+                </div>
+                <!--<div class="hero-image">
+                    <div class="image-container">
+                        <div class="code-decoration">
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                            <div class="code-line"></div>
+                        </div>
+                    </div>
+                </div>-->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-about-title">About Me</h2>
+            <div class="about-content">
+                <p data-testid="text-about-description">
+                    I'm a passionate .NET software engineer and team leader with expertise in building scalable, secure, and high-performance applications tailored to business needs.
+                    I specialize in Application Development, Database Design, Cloud Solutions, SaaS Platforms, and Web Development.
+                </p>
+                <p>
+                    I've worked on projects ranging from enterprise systems to cloud-based platforms, ensuring seamless integration, clean architecture, and maintainability.
+                    Passionate about innovation and quality, I bring strong technical skills combined with leadership experience to deliver exceptional software solutions.
+                </p>
+                <p>
+                    When I'm not coding, you'll find me exploring new technologies in the .NET ecosystem, contributing to technical communities,
+                    or enhancing my skills in software architecture and system design.
+                </p>
+
+                <!-- Fixed PDF Download Button -->
+                <a href="documents/aldoani.pdf"
+                   download="Abdulrahman-Aldwani-Resume.pdf"
+                   class="btn btn-primary"
+                   id="downloadResume"
+                   data-testid="button-download-resume">
+                    <i class="fas fa-download"></i>
+                    Download Resume
+                    <span class="file-info">(PDF, 1.2 MB)</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-projects-title">Featured Projects</h2>
+            <div class="projects-filter">
+                <button class="filter-btn active" data-filter="all" data-testid="button-filter-all">All</button>
+                <button class="filter-btn" data-filter="backend" data-testid="button-filter-backend">Backend</button>
+                <button class="filter-btn" data-filter="fullstack" data-testid="button-filter-fullstack">Full Stack</button>
+                <button class="filter-btn" data-filter="microservices" data-testid="button-filter-microservices">Microservices</button>
+            </div>
+            <div class="projects-grid">
+                <div class="project-card" data-category="backend" data-testid="card-project-1">
+                    <div class="project-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-server fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-testid="text-project-title-1">Enterprise RESTful APIs</h3>
+                        <p data-testid="text-project-desc-1">
+                            Robust RESTful APIs built with .NET Core, integrating with SQL Server and third-party services.
+                            Features include authentication, rate limiting, and comprehensive documentation with Swagger.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">.NET Core</span>
+                            <span class="tag">SQL Server</span>
+                            <span class="tag">Swagger</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-1"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-1"><i class="fas fa-external-link-alt"></i> API Docs</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="fullstack" data-testid="card-project-2">
+                    <div class="project-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-cloud fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-testid="text-project-title-2">Cloud SaaS Platform</h3>
+                        <p data-testid="text-project-desc-2">
+                            Full-stack SaaS solution with ASP.NET Core backend, Azure cloud services, and modern frontend.
+                            Includes multi-tenancy, subscription management, and real-time analytics dashboard.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">ASP.NET Core</span>
+                            <span class="tag">Azure</span>
+                            <span class="tag">SaaS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-2"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-2"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="microservices" data-testid="card-project-3">
+                    <div class="project-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-cubes fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-testid="text-project-title-3">Microservices Architecture</h3>
+                        <p data-testid="text-project-desc-3">
+                            Distributed system using .NET Core microservices with API Gateway pattern.
+                            Implements event-driven architecture, containerization, and CI/CD pipelines for automated deployment.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Microservices</span>
+                            <span class="tag">Docker</span>
+                            <span class="tag">CI/CD</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-3"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-3"><i class="fas fa-external-link-alt"></i> Architecture</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card" data-category="backend" data-testid="card-project-4">
+                    <div class="project-image">
+                        <div class="placeholder-image">
+                            <i class="fas fa-tachometer-alt fa-3x"></i>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3 data-testid="text-project-title-4">Performance Optimization Suite</h3>
+                        <p data-testid="text-project-desc-4">
+                            Comprehensive performance optimization tools including profiling, query optimization,
+                            and caching mechanisms. Dramatically improved API response times and system efficiency.
+                        </p>
+                        <div class="project-tags">
+                            <span class="tag">Performance</span>
+                            <span class="tag">Caching</span>
+                            <span class="tag">Optimization</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" data-testid="link-github-4"><i class="fab fa-github"></i> GitHub</a>
+                            <a href="#" class="project-link" data-testid="link-demo-4"><i class="fas fa-external-link-alt"></i> Case Study</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-skills-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category" data-testid="category-backend">
+                    <h3><i class="fas fa-server"></i> Backend Development</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>C# & .NET Core</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>ASP.NET Core</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Entity Framework Core</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-testid="category-database">
+                    <h3><i class="fas fa-database"></i> Databases</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>SQL Server</span>
+                            <span>94%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 94%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>MySQL</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>MongoDB</span>
+                            <span>80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 80%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-testid="category-cloud">
+                    <h3><i class="fas fa-cloud"></i> Cloud & DevOps</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Azure</span>
+                            <span>88%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 88%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Docker</span>
+                            <span>85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>CI/CD</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skill-category" data-testid="category-tools">
+                    <h3><i class="fas fa-tools"></i> Tools & Methodologies</h3>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Git & GitLab</span>
+                            <span>92%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 92%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>REST APIs</span>
+                            <span>95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 95%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-info">
+                            <span>Agile Methodologies</span>
+                            <span>90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-progress" style="width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section class="experience" id="experience">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-experience-title">Professional Experience</h2>
+            <div class="timeline">
+                <div class="timeline-item" data-testid="experience-1">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" data-testid="text-date-1"> Present</div>
+                    <div class="timeline-content">
+                        <h3 data-testid="text-position-1">Back End Developer - Team Leader</h3>
+                        <h4 data-testid="text-company-1">Rowad Tatweer · Full-time</h4>
+                        <p data-testid="text-desc-1">
+                            Designed and developed robust RESTful APIs using .NET Core, integrating with SQL Server and third-party services.
+                            Collaborated with front-end teams to ensure smooth integration between frontend and backend services.
+                        </p>
+                        <ul>
+                            <li>Optimized API performance through profiling, query optimization, and implementing caching mechanisms</li>
+                            <li>Worked in an Agile environment, participating in sprint planning, code reviews, and sprint demos</li>
+                            <li>Implemented CI/CD pipelines for automated testing, building, and deployment of backend services</li>
+                            <li>Led backend development team and established coding standards and best practices</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-testid="experience-2">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" data-testid="text-date-2">2021 - 2023</div>
+                    <div class="timeline-content">
+                        <h3 data-testid="text-position-2">.NET Developer</h3>
+                        <h4 data-testid="text-company-2">Freelance & Contract Projects</h4>
+                        <p data-testid="text-desc-2">
+                            Developed and maintained multiple web applications and APIs using ASP.NET Core and various databases.
+                            Worked with clients to deliver custom software solutions tailored to their business needs.
+                        </p>
+                        <ul>
+                            <li>Built RESTful APIs serving enterprise-level applications</li>
+                            <li>Implemented database design and optimization strategies</li>
+                            <li>Developed web applications with focus on performance and security</li>
+                            <li>Provided technical consultation and solution architecture</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="timeline-item" data-testid="experience-3">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-date" data-testid="text-date-3">2018 - 2022</div>
+                    <div class="timeline-content">
+                        <h3 data-testid="text-position-3">Computer Science Education</h3>
+                        <h4 data-testid="text-company-3">Hadhramout University</h4>
+                        <p data-testid="text-desc-3">
+                            Built a solid foundation in programming, algorithms, data structures, and software development.
+                            Deepened understanding of system design, database management, and software engineering principles.
+                        </p>
+                        <ul>
+                            <li>Bachelor's Degree in Computer Science - Grade: Excellent</li>
+                            <li>Specialized in software engineering and system architecture</li>
+                            <li>Completed projects in web development and database systems</li>
+                            <li>Developed strong problem-solving and analytical skills</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <h2 class="section-title" data-testid="text-contact-title">Get In Touch</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <p>
+                        I'm always interested in hearing about new projects and opportunities.
+                        Whether you have a question about my services, want to discuss potential collaboration,
+                        or just want to say hi, feel free to reach out!
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <span>Yemen</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-globe"></i>
+                            <span>Available for remote work</span>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-dollar-sign"></i>
+                            <span>Contact for pricing</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="https://linkedin.com/in/abdulrahman-aldwani" target="_blank" class="social-link" data-testid="link-linkedin">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="https://github.com/abdulrahman-aldwani" target="_blank" class="social-link" data-testid="link-github">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:aldwani.abdulrahman@example.com" class="social-link" data-testid="link-email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm" data-testid="form-contact">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required data-testid="input-name">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required data-testid="input-email">
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Interest</label>
+                        <select id="service" name="service" data-testid="select-service">
+                            <option value="">Select a service</option>
+                            <option value="application-development">Application Development</option>
+                            <option value="cloud-development">Cloud Application Development</option>
+                            <option value="custom-software">Custom Software Development</option>
+                            <option value="database-development">Database Development</option>
+                            <option value="web-development">Web Development</option>
+                            <option value="saas-development">SaaS Development</option>
+                            <option value="consultation">Technical Consultation</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required data-testid="input-message" placeholder="Tell me about your project..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary" data-testid="button-submit">
+                        <span class="btn-text">Send Message</span>
+                        <span class="btn-loading" style="display: none;">
+                            <i class="fas fa-spinner fa-spin"></i> Sending...
+                        </span>
+                    </button>
+                    <div class="form-message" id="formMessage" style="display: none;"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; <span id="currentYear"></span> Abdulrahman Aldwani. Built with ❤️ and .NET expertise.</p>
+                <p class="footer-location"><i class="fas fa-map-marker-alt"></i> Yemen · Available Worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS Script -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
+
+
